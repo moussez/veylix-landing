@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>VEYLIX | هودي أوفر سايز</title>
+<style>
+:root{--bg:#0b0b0b;--panel:#151515;--line:#303030;--white:#fff;--muted:#aaa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+.wrap{max-width:900px;margin:auto;padding:0 18px}.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);letter-spacing:3px}.logo{font-size:25px;font-weight:900;letter-spacing:4px}.tag{font-size:11px;color:#bbb;letter-spacing:2px}
+.hero{padding:35px 0 25px;text-align:center}.eyebrow{color:#bbb;font-size:12px;letter-spacing:2px}.hero h1{font-size:clamp(30px,7vw,54px);line-height:1.2;margin:12px 0}.hero p{color:#bbb;margin:0 auto 20px;max-width:540px}
+.visual{min-height:260px;border:1px solid var(--line);border-radius:18px;background:radial-gradient(ellipse at center,#292929 0,#141414 45%,#0c0c0c 75%);display:flex;align-items:center;justify-content:center;overflow:hidden;padding:25px}
+.hoodie{width:min(340px,80%);filter:drop-shadow(0 22px 24px #000);max-height:350px;object-fit:contain}
+.placeholder{color:#aaa;text-align:center}.placeholder strong{display:block;font-size:22px;color:white;letter-spacing:4px}
+.price{font-size:32px;font-weight:bold;margin:18px 0 5px}.oldnote{color:#aaa;font-size:13px}
+.btn{display:inline-block;background:#fff;color:#111;text-decoration:none;border:0;border-radius:8px;padding:13px 24px;font-size:16px;font-weight:bold;cursor:pointer}
+section{padding:28px 0;border-top:1px solid var(--line)}h2{font-size:23px;margin:0 0 14px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.feature{background:var(--panel);border:1px solid var(--line);padding:15px;border-radius:12px;text-align:center;font-size:14px}
+.colors{display:flex;gap:12px;flex-wrap:wrap}.swatch{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 18px;display:flex;align-items:center;gap:10px}.dot{width:20px;height:20px;border-radius:50%;border:1px solid #888}.black{background:#080808}.white{background:#fff}
+form{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:13px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;font-size:13px;color:#ddd;margin-bottom:5px}input,select{width:100%;padding:13px;background:#090909;border:1px solid #444;border-radius:8px;color:white;font-size:15px}
+.total{background:#090909;border:1px solid #444;border-radius:10px;padding:14px;display:flex;justify-content:space-between;font-weight:bold}.small{font-size:12px;color:#aaa}.submit{width:100%;background:white;color:#111;border:0;border-radius:8px;padding:15px;font-size:17px;font-weight:bold;cursor:pointer}.status{font-size:13px;color:#ddd;min-height:22px}.delivery{color:#aaa;font-size:13px}.foot{text-align:center;color:#888;font-size:12px;padding:25px 0}
+@media(max-width:600px){.features{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.visual{min-height:220px}}
+</style></head>
+<body>
+<div class="wrap">
+<header class="top"><div class="logo">VEYLIX</div><div class="tag">NEW DROP · ALGERIA</div></header>
+<main>
+<div class="hero"><div class="eyebrow">OVERSIZED COLLECTION</div><h1>ستايلك. هويتك.</h1><p>هودي Veylix أوفر سايز، تصميم عصري وراحة في كل يوم.</p>
+<div class="visual"><div class="placeholder"><strong>VEYLIX</strong>أضف صور الهودي الحقيقية هنا قبل النشر</div></div>
+<div class="price">4,900 دج</div><div class="oldnote">الدفع عند الاستلام · التوصيل إلى 58 ولاية</div><p><a class="btn" href="#order">اطلب الآن</a></p></div>
+<section><h2>تفاصيل المنتج</h2><div class="features"><div class="feature">تصميم أوفر سايز عصري</div><div class="feature">قماش مريح ودافئ</div><div class="feature">مناسب للإطلالات اليومية</div></div></section>
+<section><h2>الألوان المتوفرة</h2><div class="colors"><div class="swatch"><span class="dot black"></span> أسود</div><div class="swatch"><span class="dot white"></span> أبيض</div></div><p class="small">المقاسات المتوفرة: M · L · XL</p></section>
+<section><h2 id="order">اطلب هوديك الآن</h2><p class="delivery">املأ معلوماتك وسنستقبل طلبك لمراجعته والتأكيد معك.</p>
+<form id="orderForm">
+<div><label for="name">الاسم واللقب</label><input id="name" name="name" required placeholder="اكتب اسمك الكامل"></div>
+<div class="grid"><div><label for="phone">رقم الهاتف</label><input id="phone" name="phone" required inputmode="tel" placeholder="05xxxxxxxx"></div><div><label for="wilaya">الولاية</label><input id="wilaya" name="wilaya" required placeholder="اسم الولاية"></div></div>
+<div><label for="commune">البلدية</label><input id="commune" name="commune" required placeholder="اسم البلدية"></div>
+<div class="grid"><div><label for="color">اللون</label><select id="color" name="color"><option>أسود</option><option>أبيض</option></select></div><div><label for="size">المقاس</label><select id="size" name="size"><option>M</option><option>L</option><option>XL</option></select></div></div>
+<div class="grid"><div><label for="qty">الكمية</label><select id="qty" name="qty"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></div><div><label for="shipping">طريقة التوصيل</label><select id="shipping" name="shipping"><option value="office">للمكتب — 500 دج</option><option value="home">للمنزل — 700 دج</option></select></div></div>
+<div class="total"><span>المجموع شامل التوصيل</span><span id="total">5,400 دج</span></div>
+<div class="small">سعر المنتج 4,900 دج · المكتب 500 دج · المنزل 700 دج</div>
+<button class="submit" type="submit">تأكيد الطلب</button><div class="status" id="status" role="status"></div>
+</form></section>
+</main><footer class="foot">VEYLIX © جميع الحقوق محفوظة</footer>
+</div>
+<script>
+const API_URL='/.netlify/functions/order';\nconst price=4900,shipping=document.getElementById('shipping'),qty=document.getElementById('qty'),total=document.getElementById('total');
+function calc(){total.textContent=(price*Number(qty.value)+(shipping.value==='home'?700:500)).toLocaleString('en-US')+' دج'}
+shipping.addEventListener('change',calc);qty.addEventListener('change',calc);
+document.getElementById('orderForm').addEventListener('submit',async e=>{
+ e.preventDefault();const status=document.getElementById('status');status.textContent='جاري إرسال الطلب...';
+ const f=new FormData(e.target);const data=Object.fromEntries(f.entries());data.product='هودي Veylix';data.price=price;data.shipping_cost=shipping.value==='home'?700:500;data.total=price*Number(data.qty)+data.shipping_cost;
+ try{const r=await fetch(API_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});if(!r.ok)throw new Error('send');status.textContent='تم إرسال طلبك بنجاح! سنتواصل معك لتأكيده.';e.target.reset();calc();}
+ catch(err){status.textContent='تعذر إرسال الطلب حالياً. يرجى المحاولة لاحقاً أو التواصل مع البائع.';}
+});
+</script></body></html>
