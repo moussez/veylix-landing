@@ -43,7 +43,8 @@ form{background:var(--panel);border:1px solid var(--line);border-radius:16px;pad
 </main><footer class="foot">VEYLIX © جميع الحقوق محفوظة</footer>
 </div>
 <script>
-const API_URL='/.netlify/functions/order';\nconst price=4900,shipping=document.getElementById('shipping'),qty=document.getElementById('qty'),total=document.getElementById('total');
+const API_URL='/.netlify/functions/order';
+const price=4900,shipping=document.getElementById('shipping'),qty=document.getElementById('qty'),total=document.getElementById('total');
 function calc(){total.textContent=(price*Number(qty.value)+(shipping.value==='home'?700:500)).toLocaleString('en-US')+' دج'}
 shipping.addEventListener('change',calc);qty.addEventListener('change',calc);
 document.getElementById('orderForm').addEventListener('submit',async e=>{
